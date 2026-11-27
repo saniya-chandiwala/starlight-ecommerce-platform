@@ -2,6 +2,8 @@
 
 A full-stack, multi-tier e-commerce web application built with an ASP.NET Web API backend, Entity Framework 6, Microsoft SQL Server, and an asynchronous JavaScript client. The platform implements role-based access control (Admin vs. Customer), relational integrity with explicit database constraints, and dynamic frontend state management.
 
+[▶️ **Download and Watch the Demo Video**](./Starlight%20_%20Diamond%20Jewels%20Website%20-%20Demo.mp4)
+
 ---
 
 ## Tech Stack
